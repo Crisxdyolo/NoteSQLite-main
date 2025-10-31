@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">NoteSQLite</string>
+    <string name="add_note">Agregar nota</string>
+    <string name="save_note">Guardar nota</string>
+    <string name="notes_heading">Notas</string>
+    <string name="add_note_heading">Agregar nota</string>
+    <string name="title_hint">Título</string>
+    <string name="content_hint">Descripción</string>
+    <string name="title_placeholder">Title</string>
+    <string name="content_placeholder">content</string>
+    <string name="empty_placeholder">No hay notas. Pulsa + para agregar una.</string>
+    <string name="edit_note">Editar nota</string>
+    <string name="delete_note">Eliminar nota</string>
+    <string name="confirm_delete_title">Eliminar nota?</string>
+    <string name="confirm_delete_message">¿Seguro que desea eliminar esta nota?</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+</resources>

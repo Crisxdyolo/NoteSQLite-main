@@ -1,0 +1,16 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NoteSQLite" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Personalizar tema -->
+        <item name="colorPrimary">@color/orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <!-- iconos oscuros para barras en fondo claro -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.NoteSQLite" parent="Base.Theme.NoteSQLite" />
+</resources>
